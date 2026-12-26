@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+node_modules/
+*.zip
+*.crx
+*.pem
+*.log
+# Personal subtitle files and vocabulary exports
+*.srt
+*.vtt
+sublayer-*.csv
+sublayer-*.txt
+sublayer-*.json

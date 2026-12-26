@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SubLayer</title>
+  <link rel="stylesheet" href="vocab.css">
+</head>
+<body>
+  <main>
+    <header><h1 data-i18n="vocabTitle"></h1><span id="total"></span></header>
+    <input id="search" type="search" autocomplete="off">
+    <nav>
+      <button id="csv" type="button" data-i18n="exportCsv"></button>
+      <button id="anki" type="button" data-i18n="exportAnki"></button>
+      <button id="json" type="button" data-i18n="exportJson"></button>
+      <button id="import" type="button" data-i18n="importJson"></button>
+      <button id="clear" type="button" class="danger" data-i18n="clearAll"></button>
+      <input id="file" type="file" accept=".json" hidden>
+    </nav>
+    <p id="notice" role="status"></p>
+    <ul id="list"></ul>
+    <button id="more" type="button" data-i18n="loadMore" hidden></button>
+  </main>
+  <dialog id="confirm">
+    <p data-i18n="confirmClear"></p>
+    <form method="dialog">
+      <button value="cancel" data-i18n="cancel" autofocus></button>
+      <button value="ok" class="danger" data-i18n="clearAll"></button>
+    </form>
+  </dialog>
+  <script src="../utils/i18n.js"></script>
+  <script src="../services/storage.js"></script>
+  <script src="export.js"></script>
+  <script src="vocab.js"></script>
+</body>
+</html>

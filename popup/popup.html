@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>SubLayer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header><h1>SubLayer</h1><p data-i18n="tagline"></p></header>
+  <section id="tracks"></section>
+  <p id="status" role="status"></p>
+  <details open>
+    <summary data-i18n="appearance"></summary>
+    <div id="controls"></div>
+    <button id="reset-position" type="button" data-i18n="resetPosition"></button>
+  </details>
+  <section>
+    <h2><span data-i18n="savedWords"></span>: <span id="count">0</span></h2>
+    <ul id="recent"></ul>
+    <button id="open-vocab" class="primary" type="button" data-i18n="openVocab"></button>
+  </section>
+  <script src="../utils/i18n.js"></script>
+  <script src="../utils/srtParser.js"></script>
+  <script src="../services/storage.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
